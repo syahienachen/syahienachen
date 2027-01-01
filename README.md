@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Putra Syahiena
 
-<!--
-**syahienachen/syahienachen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Front-End Developer from Indonesia. I build fast, accessible web apps with React, Angular, Next.js and TypeScript, and I'm the founder of PRUCOPHIN.
 
-Here are some ideas to get you started:
+- Front-End Developer at **SALT** (2023 – now), building web projects for Telkomsel, including MAXstream
+- Founder of **PRUCOPHIN** (2026 – now)
+- Previously Front-End Developer at **PT Mixtra Inti Tekindo** (2022 – 2023)
+- S.Kom, Information Technology, Universitas Bina Sarana Informatika
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+
+**Front-end:** React · Angular · Next.js · TypeScript · JavaScript · Tailwind CSS · HTML/CSS
+**Back-end & data:** Node.js · GraphQL · Prisma · PHP (CodeIgniter)
+**Cloud & tooling:** Vercel · AWS · GitHub Actions · Vitest
+**Networking:** MikroTik (MTCNA)
+
+## Featured work
+
+| Project | What it is | Stack |
+|---|---|---|
+| **Kita Undang Kamu** | Digital wedding invitation platform, with automated CI/CD and 80%+ test coverage | Next.js 15 · React 19 · Drizzle · NextAuth |
+| [DEVREMOTE Mobile](https://devremote-eight.vercel.app) | Installable PWA that controls a remote terminal over WebSocket | React · Vite · TypeScript · xterm.js |
+| [PRUCOPHIN](https://prucophin.vercel.app) | Company landing page | Next.js · TypeScript |
+| [Portfolio](https://putrasyahiena.vercel.app) | My personal site | Next.js |
+
+## Connect
+
+[Portfolio](https://putrasyahiena.vercel.app) · [LinkedIn](https://www.linkedin.com/in/syahienachen) · [X](https://x.com/putrasyahiena)
