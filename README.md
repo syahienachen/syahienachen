@@ -18,7 +18,7 @@ Front-End Developer from Indonesia. I build fast, accessible web apps with React
 
 | Project | What it is | Stack |
 |---|---|---|
-| **Kita Undang Kamu** | Digital wedding invitation platform, with automated CI/CD and 80%+ test coverage | Next.js 15 · React 19 · Drizzle · NextAuth |
+| [Kita Undang Kamu](https://kita-undang-kamu.vercel.app) | Digital wedding invitation platform, with automated CI/CD and 80%+ test coverage | Next.js 15 · React 19 · Drizzle · NextAuth |
 | [DEVREMOTE Mobile](https://devremote-eight.vercel.app) | Installable PWA that controls a remote terminal over WebSocket | React · Vite · TypeScript · xterm.js |
 | [PRUCOPHIN](https://prucophin.vercel.app) | Company landing page | Next.js · TypeScript |
 | [Portfolio](https://putrasyahiena.vercel.app) | My personal site | Next.js |
